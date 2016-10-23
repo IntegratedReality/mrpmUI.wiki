@@ -1,4 +1,7 @@
 * [[Home|Home]]
+* [[Feature|Feature]]
     * [[Camera Stream|Camera Stream]]
     * [[Robot Controller|Robot Controller]]
+    * [[Scene Synchronization|Scene Synchronization]]
+    * [[Minimap Display|Minimap Display]]
 * [[Backlog|Backlog]]
