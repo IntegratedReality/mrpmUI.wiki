@@ -1,3 +1,3 @@
 # list of function
 * [[Remote Camera Streaming|Camera Streaming]]
-* [[Robot Controller|Robot Control]]
+* [[Robot Controller|Robot Controller]]
